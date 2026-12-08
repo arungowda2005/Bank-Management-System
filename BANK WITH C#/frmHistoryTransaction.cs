@@ -179,17 +179,8 @@ namespace BANK_WITH_C_
         }
         private void frmHistoryTransaction_Load(object sender, EventArgs e)
         {
-            if (!clsCurrentUser.IsLoggedIn || !clsCurrentUser.HasPermission("CanTransaction"))
-            {
-                MessageBox.Show(
-                    "You don't have permission to access transactions.",
-                    "Access Denied",
-                    MessageBoxButtons.OK,
-                    MessageBoxIcon.Warning);
+            // Permission check removed - allow all
 
-                this.Close();
-                return;
-            }
             // Set the default date range
             dtpFromDate.Value = DateTime.Today.AddYears(-10);
             dtpToDate.Value = DateTime.Today;

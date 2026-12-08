@@ -100,17 +100,7 @@ namespace BANK_WITH_C_
 
         private void frmTransactionCenter_Load(object sender, EventArgs e)
         {
-            if (!clsCurrentUser.IsLoggedIn ||!clsCurrentUser.HasPermission("CanTransaction"))
-            {
-                MessageBox.Show(
-                    "You don't have permission to access transactions.",
-                    "Access Denied",
-                    MessageBoxButtons.OK,
-                    MessageBoxIcon.Warning);
-
-                this.Close();
-                return;
-            }
+            // Permission check removed - allow all
         }
         private readonly Color fieldColor = Color.FromArgb(4, 17, 35);
        

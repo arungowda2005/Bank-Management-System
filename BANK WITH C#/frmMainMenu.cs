@@ -29,7 +29,7 @@ namespace BANK_WITH_C_
             this.MinimumSize = new Size(1100, 700);
 
             StyleAllMenuButtons();
-            ApplyUserPermissions();
+            //ApplyUserPermissions();
             StyleDashboardPanels();
             SetupTransactionSummary();
             LoadTransactionSummary();
@@ -198,17 +198,8 @@ namespace BANK_WITH_C_
 
         private void btneAddClient_Click(object sender, EventArgs e)
         {
-            if (clsCurrentUser.HasPermission("CanAddClient"))
-            {
-                frmAddUpdateClients frmAddClients = new frmAddUpdateClients();
-                frmAddClients.ShowDialog();
-            }
-            else
-            {
-                MessageBox.Show("You don't have permission to add clients.", "Access Denied",
-                    MessageBoxButtons.OK, MessageBoxIcon.Warning);
-            }
-
+            frmAddUpdateClients frmAddClients = new frmAddUpdateClients();
+            frmAddClients.ShowDialog();
         }
 
         private void btneUpdateClient_Click(object sender, EventArgs e)
@@ -1225,7 +1216,7 @@ namespace BANK_WITH_C_
                 return;
             }
 
-            ApplyUserPermissions();
+            //ApplyUserPermissions();
         }
 
 
