@@ -321,9 +321,9 @@ Potential areas for future development include:
 **Anouar Derja**  
 Backend-Focused Software Developer
 
-- **GitHub:** [Anouar-Derja](https://github.com/Anouar-Derja)
-- **Portfolio:** [anouarderja.com](https://anouarderja.com/)
-- **Project Repository:** [PrBank-Management-System](https://github.com/Anouar-Derja/PrBank-Management-System)
+- **GitHub:** [Arun Kumar S R](https://github.com/arungowda2005)
+
+- **Project Repository:** [Bank-Management-System](https://github.com/arungowda2005/Bank-Management-System.git)
 
 ---
 
