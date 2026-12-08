@@ -318,8 +318,8 @@ Potential areas for future development include:
 
 ## 👨‍💻 Author
 
-**Anouar Derja**  
-Backend-Focused Software Developer
+**Arun Kumar S R**  
+Software Developer
 
 - **GitHub:** [Arun Kumar S R](https://github.com/arungowda2005)
 
